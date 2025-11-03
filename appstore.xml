@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts>
+    <shortcut>
+        <name>App Store</name>
+        <iconfile>Icon\widgets.ico</iconfile>
+        <iconlocalpath>C:\Program Files\Common Files\Group\Icons</iconlocalpath>
+        <url>companyportal:</url>
+        <urlargs></urlargs>
+        <installpaths>
+            <path>C:\Users\Public\Desktop</path>
+            <path>C:\ProgramData\Microsoft\Windows\Start Menu</path>
+        </installpaths>
+    </shortcut>
+</shortcuts>
